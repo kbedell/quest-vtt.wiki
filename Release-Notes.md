@@ -1,1 +1,0 @@
-This page will house release notes for all stable branch versions.
