@@ -1,4 +1,4 @@
-# Release v1.5
+# Release v1.6
 ## New & Improved
 * Added additional localization support
 
