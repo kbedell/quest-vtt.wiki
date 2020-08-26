@@ -1,4 +1,4 @@
-# Release v1.3
+# Release v1.5
 ## New & Improved
 * Added the ability to add "Gear" aka custom equipment
 * Added gear adder to character sheet
