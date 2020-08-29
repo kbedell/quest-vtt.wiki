@@ -1,3 +1,6 @@
+# Development Plans
+* [Development Plans Link](https://github.com/kbedell/quest-vtt/wiki/Quest-VTT-Development-Plans)
+
 # How To's
 * [Installation](https://github.com/kbedell/quest-vtt/wiki/Installation-Instructions)
 
