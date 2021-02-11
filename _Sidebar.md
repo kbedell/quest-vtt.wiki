@@ -5,6 +5,7 @@
 * [Installation](https://github.com/kbedell/quest-vtt/wiki/Installation-Instructions)
 
 # Release Notes
+* [v1.11.1](https://github.com/kbedell/quest-vtt/wiki/rn-v1.11.1)
 * [v1.11.0](https://github.com/kbedell/quest-vtt/wiki/rn-v1.11.0)
 * [v1.10.4](https://github.com/kbedell/quest-vtt/wiki/rn-v1.10.4)
 * [v1.10.3](https://github.com/kbedell/quest-vtt/wiki/rn-v1.10.3)
